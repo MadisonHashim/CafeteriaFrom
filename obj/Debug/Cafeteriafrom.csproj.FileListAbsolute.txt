@@ -1,0 +1,10 @@
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\bin\Debug\Cafeteriafrom.exe.config
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\bin\Debug\Cafeteriafrom.exe
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\bin\Debug\Cafeteriafrom.pdb
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.csproj.AssemblyReference.cache
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.Form1.resources
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.Properties.Resources.resources
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.csproj.GenerateResource.cache
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.csproj.CoreCompileInputs.cache
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.exe
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.pdb
