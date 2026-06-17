@@ -8,3 +8,7 @@ C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.cs
 C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.csproj.CoreCompileInputs.cache
 C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.exe
 C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.pdb
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.Cafeteria.Principal.resources
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.Calculadora.Calculadora_hola_mundo.resources
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.Login.FrmLogin.resources
+C:\Users\Thinkval\Desktop\Programas POO\Cafeteriafrom\obj\Debug\Cafeteriafrom.Maquina_expandedora.MaquinaEXpandedora.resources
